@@ -7,8 +7,8 @@
 
 
 **Tagline:** *If it's not South Side, it's not the best!*
-
-"A complete Django-based e-commerce platform with Stripe payment integration, built for local development."
+ 
+A complete Django-based e-commerce platform with Stripe payment integration, built for local development.
 
 ## Features
 
